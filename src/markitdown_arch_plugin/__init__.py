@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2025-present tsdicloud <tsdicloud@magenta.de>
+#
+# SPDX-License-Identifier: MIT
+from ._plugin import __plugin_interface_version__, register_converters
+from .__about__ import __version__
+
+__all__ = [
+    "__version__",
+    "__plugin_interface_version__",
+    "register_converters"
+]
