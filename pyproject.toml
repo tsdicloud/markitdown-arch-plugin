@@ -24,7 +24,7 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-  "markitdown>=0.1.6",
+  "markitdown==0.1.5",
   "markitdown-mcp>=0.0.1a4",
   "openai>=1.98.0",
   "pymupdf-layout",
